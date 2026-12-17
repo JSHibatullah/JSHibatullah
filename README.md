@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Ja'far Shodiq Hibatullah — Information Technology student at Universitas Gadjah Mada. Web development, AI, and IoT." />
+  <img src="./assets/header.svg" width="100%" alt="Ja'far Shodiq Hibatullah — Information Engineering student at Universitas Gadjah Mada. Web development, AI, and IoT." />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## Hi there, I'm Ja'far 👋
 
-I'm an **Information Technology student at Universitas Gadjah Mada**, interested in turning research ideas into useful digital products. My projects bring together web development, AI, and IoT, with applications in sustainability, agriculture, and everyday services.
+I'm an **Information Engineering student at Universitas Gadjah Mada**, interested in turning research ideas into useful digital products. My projects bring together web development, AI, and IoT, with applications in sustainability, agriculture, and everyday services.
 
 I enjoy working through the whole process: understanding a problem, building a prototype, testing it, and improving the experience for the people who use it.
 
