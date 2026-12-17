@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Ja'far Shodiq Hibatullah</title>
+  <desc id="desc">Information Technology student at Universitas Gadjah Mada. Building across web, AI, and IoT.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#102C3F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="52" y1="0" x2="1148" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#7DD3FC" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <path d="M52 49H1148" stroke="url(#accent)" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="54" y="87" fill="#67E8F9" font-size="13" font-weight="600" letter-spacing="3">JSHIBATULLAH / GITHUB</text>
+    <text x="52" y="151" fill="#F8FAFC" font-size="44" font-weight="700" letter-spacing="-1">Ja'far Shodiq Hibatullah</text>
+    <text x="54" y="190" fill="#CBD5E1" font-size="20">Information Technology student · Universitas Gadjah Mada</text>
+    <text x="54" y="223" fill="#94A3B8" font-size="18">Turning research ideas into useful digital products.</text>
+    <rect x="54" y="257" width="67" height="31" rx="15.5" fill="#67E8F9" fill-opacity="0.09" stroke="#67E8F9" stroke-opacity="0.25"/>
+    <text x="87.5" y="277" fill="#A5F3FC" font-size="13" font-weight="600" text-anchor="middle">WEB</text>
+    <rect x="132" y="257" width="53" height="31" rx="15.5" fill="#67E8F9" fill-opacity="0.09" stroke="#67E8F9" stroke-opacity="0.25"/>
+    <text x="158.5" y="277" fill="#A5F3FC" font-size="13" font-weight="600" text-anchor="middle">AI</text>
+    <rect x="196" y="257" width="62" height="31" rx="15.5" fill="#67E8F9" fill-opacity="0.09" stroke="#67E8F9" stroke-opacity="0.25"/>
+    <text x="227" y="277" fill="#A5F3FC" font-size="13" font-weight="600" text-anchor="middle">IoT</text>
+  </g>
+  <g stroke="#67E8F9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="971" y="112" width="138" height="112" rx="16" fill="#0B1728" stroke-opacity="0.25"/>
+    <path d="M1006 151L988 168L1006 185M1074 151L1092 168L1074 185M1048 144L1032 192" stroke-width="4"/>
+    <circle cx="1040" cy="269" r="5" fill="#67E8F9" stroke="none"/>
+    <path d="M1040 224V259M971 168H934M1109 168H1148" stroke-opacity="0.25" stroke-width="2"/>
+    <circle cx="926" cy="168" r="4" fill="#38BDF8" stroke="none"/>
+    <circle cx="1156" cy="168" r="4" fill="#38BDF8" stroke="none"/>
+  </g>
+</svg>
