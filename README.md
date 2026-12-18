@@ -46,14 +46,20 @@ Start with a clear problem. Build something people can try. Learn from their fee
 
 ### 📊 GitHub activity
 
+<!-- GITHUB-ACTIVITY:START -->
 <p align="center">
-  <a href="https://github.com/JSHibatullah?tab=repositories">
+  <a href="https://github.com/JSHibatullah?tab=overview">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JSHibatullah&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=67E8F9&amp;icon_color=38BDF8&amp;text_color=CBD5E1" />
-      <img src="https://github-readme-stats.vercel.app/api?username=JSHibatullah&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=075985&amp;icon_color=0284C7&amp;text_color=334155" alt="Ja'far's public GitHub activity, provided by GitHub Readme Stats" width="467" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg" />
+      <img src="./assets/github-activity-light.svg" alt="Ja'far's automatically updated GitHub statistics and contribution calendar" width="760" />
     </picture>
   </a>
 </p>
+
+<p align="center">
+  <sub>Updated automatically every 30 minutes with GitHub Actions · Contribution data follows GitHub's visibility and counting rules.</sub>
+</p>
+<!-- GITHUB-ACTIVITY:END -->
 
 ### 🌐 Let's connect
 
