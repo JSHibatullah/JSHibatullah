@@ -56,10 +56,6 @@ Start with a clear problem. Build something people can try. Learn from their fee
   </a>
 </p>
 
-<p align="center">
-  <sub>Updated automatically every 30 minutes with GitHub Actions · Contribution data follows GitHub's visibility and counting rules.</sub>
-</p>
-<!-- GITHUB-ACTIVITY:END -->
 
 ### 🌐 Let's connect
 
